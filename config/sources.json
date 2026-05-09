@@ -1,0 +1,56 @@
+{
+  "telegram": [
+    {
+      "name": "Telegram Channel 1",
+      "url": "https://t.me/s/cnbcarabiatv",
+      "languageHint": "ar"
+    },
+    {
+      "name": "Telegram Channel 2",
+      "url": "https://t.me/s/youm7official",
+      "languageHint": "ar"
+    },
+    {
+      "name": "Telegram Channel 3",
+      "url": "https://t.me/s/alarabytv-breaking-news",
+      "languageHint": "ar"
+    },
+    {
+      "name": "Telegram Channel 4",
+      "url": "https://t.me/s/ajel-alaan",
+      "languageHint": "ar"
+    },
+    {
+      "name": "Telegram Channel 5",
+      "url": "https://t.me/s/alarabiya-egypt",
+      "languageHint": "ar"
+    },
+    {
+      "name": "Telegram Channel 6",
+      "url": "https://t.me/s/iran-breaking-news",
+      "languageHint": "ar"
+    },
+    {
+      "name": "Telegram Channel 7",
+      "url": "https://t.me/s/MubasherInfoo",
+      "languageHint": "ar"
+    },
+    {
+      "name": "Telegram Channel 8",
+      "url": "https://t.me/s/france24-arabic",
+      "languageHint": "ar"
+    }
+  ],
+  "reddit": [
+    {
+      "name": "WorldNews",
+      "url": "https://www.reddit.com/r/worldnews/new/.rss",
+      "languageHint": "en"
+    },
+    {
+      "name": "MiddleEastNews",
+      "url": "https://www.reddit.com/r/MiddleEastNews/new/.rss",
+      "languageHint": "en"
+    }
+  ]
+}

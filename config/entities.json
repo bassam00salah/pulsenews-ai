@@ -1,0 +1,13 @@
+{
+  "gaza": ["غزة", "gaza", "قطاع غزة"],
+  "israel": ["إسرائيل", "israel", "idf", "جيش الاحتلال", "تل أبيب", "tel aviv"],
+  "lebanon": ["لبنان", "lebanon", "بيروت", "beirut"],
+  "hezbollah": ["حزب الله", "hezbollah"],
+  "egypt": ["مصر", "egypt", "القاهرة", "cairo", "سيناء", "sinai"],
+  "iran": ["إيران", "iran", "tehran", "طهران"],
+  "syria": ["سوريا", "syria", "دمشق", "damascus"],
+  "red_sea": ["البحر الأحمر", "red sea", "الحوثي", "houthis", "houthi"],
+  "usa": ["أمريكا", "الولايات المتحدة", "united states", "usa", "washington"],
+  "russia": ["روسيا", "russia", "moscow"],
+  "ukraine": ["أوكرانيا", "ukraine", "kyiv"]
+}

@@ -1,0 +1,98 @@
+{
+  "updatedAt": "2026-05-09T20:47:05.426Z",
+  "totalSources": 10,
+  "okSources": 10,
+  "failedSources": 0,
+  "sources": [
+    {
+      "platform": "telegram",
+      "name": "Telegram Channel 1",
+      "url": "https://t.me/s/cnbcarabiatv",
+      "status": "ok",
+      "postsCount": 20,
+      "durationMs": 612,
+      "checkedAt": "2026-05-09T20:47:01.300Z"
+    },
+    {
+      "platform": "telegram",
+      "name": "Telegram Channel 2",
+      "url": "https://t.me/s/youm7official",
+      "status": "ok",
+      "postsCount": 20,
+      "durationMs": 275,
+      "checkedAt": "2026-05-09T20:47:01.575Z"
+    },
+    {
+      "platform": "telegram",
+      "name": "Telegram Channel 3",
+      "url": "https://t.me/s/alarabytv-breaking-news",
+      "status": "ok",
+      "postsCount": 0,
+      "durationMs": 619,
+      "checkedAt": "2026-05-09T20:47:02.194Z"
+    },
+    {
+      "platform": "telegram",
+      "name": "Telegram Channel 4",
+      "url": "https://t.me/s/ajel-alaan",
+      "status": "ok",
+      "postsCount": 0,
+      "durationMs": 256,
+      "checkedAt": "2026-05-09T20:47:02.450Z"
+    },
+    {
+      "platform": "telegram",
+      "name": "Telegram Channel 5",
+      "url": "https://t.me/s/alarabiya-egypt",
+      "status": "ok",
+      "postsCount": 0,
+      "durationMs": 283,
+      "checkedAt": "2026-05-09T20:47:02.733Z"
+    },
+    {
+      "platform": "telegram",
+      "name": "Telegram Channel 6",
+      "url": "https://t.me/s/iran-breaking-news",
+      "status": "ok",
+      "postsCount": 0,
+      "durationMs": 270,
+      "checkedAt": "2026-05-09T20:47:03.003Z"
+    },
+    {
+      "platform": "telegram",
+      "name": "Telegram Channel 7",
+      "url": "https://t.me/s/MubasherInfoo",
+      "status": "ok",
+      "postsCount": 20,
+      "durationMs": 246,
+      "checkedAt": "2026-05-09T20:47:03.249Z"
+    },
+    {
+      "platform": "telegram",
+      "name": "Telegram Channel 8",
+      "url": "https://t.me/s/france24-arabic",
+      "status": "ok",
+      "postsCount": 0,
+      "durationMs": 287,
+      "checkedAt": "2026-05-09T20:47:03.536Z"
+    },
+    {
+      "platform": "reddit",
+      "name": "WorldNews",
+      "url": "https://www.reddit.com/r/worldnews/new/.rss",
+      "status": "ok",
+      "postsCount": 25,
+      "durationMs": 881,
+      "checkedAt": "2026-05-09T20:47:04.417Z"
+    },
+    {
+      "platform": "reddit",
+      "name": "MiddleEastNews",
+      "url": "https://www.reddit.com/r/MiddleEastNews/new/.rss",
+      "status": "ok",
+      "postsCount": 25,
+      "durationMs": 945,
+      "checkedAt": "2026-05-09T20:47:05.363Z"
+    }
+  ]
+}
